@@ -1,0 +1,14 @@
+{
+  "name": "rule-wording",
+  "owner": {
+    "name": "manuelpaulo"
+  },
+  "description": "Word agent rules the way agents follow them (arXiv:2611.04367).",
+  "plugins": [
+    {
+      "name": "rule-wording",
+      "source": "./",
+      "description": "Linter for AGENTS.md / CLAUDE.md rule wording."
+    }
+  ]
+}

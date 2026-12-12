@@ -1,0 +1,21 @@
+{
+  "name": "rule-wording",
+  "version": "0.1.0",
+  "description": "Lint AGENTS.md / CLAUDE.md for the rule wordings coding agents follow least: conditional (If you X, do Y) and never-without rules, with direct rewrites. Implements the findings of arXiv:2611.04367.",
+  "author": {
+    "name": "manuelpaulo"
+  },
+  "homepage": "https://github.com/manuelpaulo/rule-wording",
+  "repository": "https://github.com/manuelpaulo/rule-wording",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "agents-md",
+    "claude-md",
+    "context-engineering",
+    "linter",
+    "coding-agents",
+    "agent-skills"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
