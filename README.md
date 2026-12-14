@@ -6,6 +6,31 @@
 
 **Same rule, different wording: 72% vs 17% compliance. Lint your AGENTS.md and CLAUDE.md for the wordings agents follow least.**
 
+## In plain words
+
+**The problem.** People who use AI coding assistants write a file of house
+rules for them (called `AGENTS.md` or `CLAUDE.md`): "use this format",
+"never touch that folder". The assistant reads the file before it starts
+working.
+
+**Why it matters.** The paper found that the *wording* of a rule changes how
+often it is followed. The same rule written as a plain instruction was
+followed 72% of the time; written as "never do X without Y" it was followed
+17% of the time. Rules that start with "if..." also did worse.
+
+**What this repo does.** It reads your rules file and points at the rules
+written in the forms that were followed least, with a suggestion for a
+direct rewrite. It is like a spell checker, but for instructions to an AI.
+
+**What we saw.** We tried a small version of the experiment with Claude
+Haiku and found no clear difference (4, 5 and 5 out of 8). We report it as
+is: the effect may depend on the model, and stronger tests are needed.
+
+**Who it is for.** Anyone who keeps a rules file for an AI assistant. It does
+not run the AI; it only checks how your rules are written.
+
+## For developers
+
 *Do Coding Agents Follow AGENTS.md? The Effect of Policy Wording on
 Instruction Compliance* (Tsuchida, Fan, Shimari, Kula and Matsumoto,
 [arXiv:2611.04367](https://arxiv.org/abs/2611.04367)) appended one checkable
